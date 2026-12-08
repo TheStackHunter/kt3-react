@@ -1,7 +1,6 @@
 import User from "../models/User.js";
 import tokenService from "../services/tokenService.js";
 
-
 class Auth{
     async authUser(req , res, next) {
         try {

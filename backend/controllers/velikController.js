@@ -1,6 +1,5 @@
 import Velik from "../models/Velik.js"
 import fileService from "../services/fileService.js"
-
 class VelikContoller {
   async CreateVelik(req, res) {
     try {

@@ -2,7 +2,7 @@ import User from "../models/User.js";
 import passwordService from "../services/passwordService.js";
 import tokenService from "../services/tokenService.js";
 
-class AuthController {
+class AuthorizationController {
   async register(req, res) {
     try {
       const { firstName, lastName, email, password, avatar, role } = req.body;
@@ -94,4 +94,4 @@ class AuthController {
 
 }
 
-export default new AuthController();
+export default new AuthorizationController();

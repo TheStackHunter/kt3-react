@@ -5,7 +5,7 @@ import auth from "../middleware/auth.js";
 const router = Router();
 
 router.post("/registration", authController.register);
-router.post("/auth", authController.login);
+router.post("/authorization", authController.login);
 
 router.get('/me' , auth.authUser, authController.getMe)
 export default router;
